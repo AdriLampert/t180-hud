@@ -1,0 +1,38 @@
+T180 HUD - app para Assetto Corsa (requer Custom Shaders Patch)
+
+INSTALAR
+1. Extraia o .zip dentro da pasta "assettocorsa". O app fica em assettocorsa\apps\lua\T180HUD.
+2. Abra o jogo e entre na pista com um T-180.
+3. Leve o mouse até a borda direita da tela para abrir a lista de apps.
+4. Ative "T180 HUD - Time", "T180 HUD - Laps" e "T180 HUD - Speed".
+
+AJUSTAR
+- Passe o mouse sobre um painel para ver a barra de título: arraste por ela para mover e pelo canto da janela para redimensionar.
+- A engrenagem na barra de título abre as configurações: cores, tamanho, km/h ou mph e a opção "Large gear, small speed", que dá destaque à marcha.
+
+TEMPERATURAS
+Core e frame são lidos do mod, em Kelvin. Na metade do velocímetro, a barra do core marca 1800 K e a do frame, 1000 K.
+Os riscos acesos são brancos e ficam vermelhos perto do limite.
+Em carros sem esses dados, e em replays, os riscos ficam apagados.
+
+ANEL DE VOLTAS
+Acende conforme a volta avança e zera na chegada. Em pistas sem linha de referência, usa a distância percorrida;
+a primeira volta pode ser uma estimativa, e as seguintes usam o comprimento medido.
+
+Ao voltar aos boxes ou reiniciar a sessão, o anel e o tempo recomeçam do zero.
+
+DRIFT
+A barra amarela na parte de cima do anel externo cresce a partir do centro para o lado da derrapagem. A faixa vermelha fina na ponta
+mostra para onde o ângulo está indo. Mesma leitura do app AllTheInfo; não é preciso ter o app instalado.
+
+JUMPJACK
+A barra verde mostra a carga do jumpjack mais carregado, lida do mod. Fica toda acesa quando a carga chega ao máximo.
+
+BOOST
+A luz "Boost" acende enquanto o pós-combustor da turbina está em uso.
+
+PEDAIS
+No quarto inferior direito do conta-giros, a linha de dentro (verde) é o acelerador e a de fora (vermelha), o freio.
+
+FONTES
+Derivadas de fontes livres (SIL Open Font License, textos em fonts\OFL-wide.txt e fonts\OFL-digital.txt), com números próprios.
