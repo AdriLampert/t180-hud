@@ -40,15 +40,8 @@ Every main color can be changed in-game, and each panel can be moved and resized
 
 ## Credits
 
-- ohyeah2389 for the Assetto T-180 platform
-- Letters based on Zen Dots and Orbitron, both under the SIL Open Font License
+- Thanks to ohyeah2389 for the Assetto T-180 platform
+- Fonts based on Zen Dots and Orbitron, both under the SIL Open Font License
 
 This is an unofficial fan-made app. The T-180 mod is not included.
 
----
-
-## Português
-
-HUD para os carros T-180 no Assetto Corsa, com design inspirado na interface do cockpit do Mach 6 do filme Speed Racer (2008). São três painéis: tempo de volta, contador de voltas e velocímetro. O velocímetro mostra velocidade, marcha, RPM, temperatura de core e frame, carga do jumpjack, Boost, ângulo de drift, acelerador e freio. As cores, o tamanho dos painéis e o layout podem ser mudados dentro do jogo.
-
-**Instalação:** baixe o `T180HUD.zip` na [última versão](https://github.com/AdriLampert/t180-hud/releases/latest), extraia na pasta `assettocorsa` e ative as janelas **T180 HUD** na lista de apps, na borda direita da tela. É preciso ter o Custom Shaders Patch v0.2.8 ou superior e o mod Assetto T-180.
